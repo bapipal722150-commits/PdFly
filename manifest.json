@@ -1,0 +1,17 @@
+{
+  "name": "PdFly",
+  "short_name": "PdFly",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#070b17",
+  "theme_color": "#070b17",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
